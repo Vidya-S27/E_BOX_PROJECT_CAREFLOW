@@ -1,0 +1,4 @@
+BACKEND/__pycache__/
+BACKEND/*.sqlite3
+FRONTEND/dist/
+FRONTEND/node_modules/
